@@ -4,6 +4,8 @@ MPhys project, University of Leeds, 2025.
 
 A Python algorithm built to specify the allowed exchange interaction tensor components between any two atoms in a crystal. Given a magnetic crystal, it finds the space group and its symmetry operations, and applies these at the bond level. Each operation that leaves a bond invariant constrains the bond's exchange tensor, following Neumann's principle.
 
+Validated on MnF$_2$, Y$_3$Fe$_5$O$_1_2$, and Mn$_5$Ge$_3$, it uncovered previously overlooked bond distinctions and clearly identifies antisymmetric exchange in crystals with inversion symmetry.
+
 ## Background
 
 Exchange arises from the competition between Coulomb repulsion and kinetic energy, as a consequence of the Pauli exclusion principle. Between localised atomic spins, it gives rise to spontaneous magnetisation even in the absence of an applied magnetic field.
