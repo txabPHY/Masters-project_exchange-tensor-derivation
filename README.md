@@ -16,7 +16,7 @@ $$
 H = -\sum_{\langle i,j \rangle} \mathbf{S}_i \cdot \mathbf{J}_{ij} \cdot \mathbf{S}_j
 $$
 
-where $\mathbf{S}_i$ and $\mathbf{S}_j$ are the dimensionless spin vectors at sites $i$ and $j$, $\langle i,j \rangle$ indicates a sum over all pairs of neighbouring spins, and $\mathbf{J}_{ij}$ is the 3×3 exchange interaction tensor between spins $i$ and $j$ (in joules). $\mathbf{J}_{ij}$ can be split into an isotropic part, a symmetric anisotropic part, and an antisymmetric part (the Dzyaloshinskii-Moriya interaction, DMI).
+where $\mathbf{S}_i$ and $\mathbf{S}_j$ are the dimensionless spin vectors at sites $i$ and $j$, $\langle i,j \rangle$ indicates a sum over all pairs of neighbouring spins, and $\mathbf{J}_{ij}$ is the $3 \times 3$ exchange interaction tensor between spins $i$ and $j$ (in joules). $\mathbf{J}_{ij}$ can be split into an isotropic part, a symmetric anisotropic part, and an antisymmetric part (the Dzyaloshinskii–Moriya interaction, DMI).
 
 Neumann's principle states that a physical property must respect the symmetries of the system it describes. Applied to a single bond, any symmetry operation that leaves the bond unchanged (or reverses it) reduces the number of independent components of $\mathbf{J}_{ij}$. A bond can have lower symmetry than the crystal as a whole, so DMI can be allowed on a bond even in a centrosymmetric crystal. Working these constraints out by hand is slow and prone to error, so this project automates it.
 
