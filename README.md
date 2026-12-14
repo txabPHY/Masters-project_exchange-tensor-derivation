@@ -4,7 +4,7 @@ MPhys project, University of Leeds, 2025.
 
 A Python algorithm built to specify the allowed exchange interaction tensor components between any two atoms in a crystal. Given a magnetic crystal, it finds the space group and its symmetry operations, and applies these at the bond level. Each operation that leaves a bond invariant constrains the bond's exchange tensor, following Neumann's principle.
 
-Validated on $\text{MnF}_2$ $\text{Y}_{3}\text{Fe}_{5}\text{O}_{12}$, and $\text{Mn}_5\text{Ge}_3$, it uncovered previously overlooked bond distinctions and clearly identifies antisymmetric exchange in crystals with inversion symmetry.
+Validated on $\mathrm{MnF_2}$, $\mathrm{Y_3Fe_5O_{12}}$, and $\mathrm{Mn_5Ge_3}$, it uncovered previously overlooked bond distinctions and clearly identifies antisymmetric exchange in crystals with inversion symmetry.
 
 ## Background
 
